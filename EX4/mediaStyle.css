@@ -1,0 +1,25 @@
+.content {
+    background-color: red;
+    padding: 20px;
+    display: inline-block;
+}
+
+.small {
+    display: block;
+}
+
+.big {
+    display: none; 
+}
+
+@media (min-width: 500px) {
+    .content {
+        background-color: lightgreen;
+    }
+    .big {
+        display: block;
+    }
+    .small {
+        display: none;
+    }
+}
